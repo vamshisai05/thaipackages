@@ -41,7 +41,7 @@ Free Unsplash had no clearly identifiable Pattaya or Phuket landmark shot, so th
 
 ## Art direction (applies to every shot)
 
-- **Real people, real trips.** Use Indian families and couples who look like our Khammam and Hyderabad travellers, not generic Western models. Photos of our own guests (with written permission) are ideal.
+- **Real people, real trips.** Use Indian families and couples who look like our Hyderabad and Telangana travellers, not generic Western models. Photos of our own guests (with written permission) are ideal.
 - **Warm, aspirational, honest.** Golden-hour or soft morning light. Rich but natural colour, no heavy filters, nothing that feels like a stock-photo pose.
 - **Comfort is the story.** Show the things that make us different: private AC vans, spacious condos with kitchens, Telugu-speaking guides, Indian food, families relaxed and together.
 - **Respect and modesty.** Family-appropriate clothing and settings throughout, including the nightlife and bachelor shots.
@@ -99,12 +99,12 @@ Save as **.jpg**, sRGB, quality 75–80 (run through squoosh.app or TinyPNG). Lo
 | File | Where | The perfect image |
 |---|---|---|
 | `about-hero.jpg` | About page banner | Wide golden-hour panorama of Thai islands from a boat deck, with our branded flag or cap visible on the rail. |
-| `about-story.jpg` | "Our story" image with floating badge | Our founder or team with a happy Khammam family at Bangkok airport arrivals, holding a "Welcome" sign in Telugu. |
+| `about-story.jpg` | "Our story" image with floating badge | Our founder or team with a happy Hyderabad family at Bangkok airport arrivals, holding a "Welcome" sign in Telugu. |
 | `commitment-condos.jpg` | Commitment 1: Signature Premium Condos | Sea-view condo balcony at sunrise, with coffee cups on the table and the pool below. |
 | `commitment-private-transfers.jpg` | Commitment 2: 100% Private AC Transfers | Interior of our private van: clean leather seats, chilled water bottles, a family settling in. |
 | `commitment-indian-dining.jpg` | Commitment 3: Self-Cook & Indian Dining | A condo kitchen counter stocked with Indian groceries (atta, rice, spices, milk, tea), and a mother cooking dosa with a child watching. |
 | `commitment-transparent-pricing.jpg` | Commitment 4: Transparent Itemized Pricing | Hands holding a phone showing a neat WhatsApp itinerary and quote, with a passport and boarding pass on a desk. |
-| `step-1-share-your-plan.jpg` | Step 1: Share Your Travel Plan | A couple at home in Khammam sending a WhatsApp message on a phone, with a map of Thailand on the table. |
+| `step-1-share-your-plan.jpg` | Step 1: Share Your Travel Plan | A couple at home in Hyderabad sending a WhatsApp message on a phone, with a map of Thailand on the table. |
 | `step-2-custom-proposal.jpg` | Step 2: Receive Custom Proposal | Close-up of a laptop showing a beautifully formatted day-by-day itinerary. |
 | `step-3-fine-tune.jpg` | Step 3: Fine-Tune & Confirm | Our consultant on a video call with a family, pointing at the itinerary, everyone smiling. |
 | `step-4-enjoy.jpg` | Step 4: Enjoy Seamless Travel | The family jumping for joy on a Phi Phi beach, in a candid moment. |

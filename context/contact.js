@@ -14,20 +14,34 @@ export const CONTACT = {
   email: "info@thaipackages.com",
 
   address: {
-    company: "ThaiPackages Co., Ltd.",
-    building: "Interchange 21 Tower, Level 18",
-    street: "399 Sukhumvit Road, Khlong Toei Nuea, Watthana",
+    company: "ThaiPackages.com",
+    area: "Sukhumvit",
     city: "Bangkok",
-    postalCode: "10110",
     country: "Thailand",
-    full: "ThaiPackages Co., Ltd., Level 18, Interchange 21 Tower, 399 Sukhumvit Road, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand"
+    full: "Sukhumvit, Bangkok, Thailand"
   },
 
+  offices: [
+    {
+      label: "Thailand Office",
+      primary: "Sukhumvit",
+      subtext: "Bangkok, Thailand",
+      addressLocality: "Sukhumvit, Bangkok",
+      addressCountry: "TH"
+    },
+    {
+      label: "India Office",
+      primary: "Telangana",
+      subtext: "Hyderabad, India",
+      addressLocality: "Hyderabad",
+      addressRegion: "Telangana",
+      addressCountry: "IN"
+    }
+  ],
+
   officeLocations: [
-    "ThaiPackages Co., Ltd.",
-    "Level 18, Interchange 21 Tower",
-    "399 Sukhumvit Road, Khlong Toei Nuea, Watthana",
-    "Bangkok 10110, Thailand"
+    "Thailand Office: Sukhumvit, Bangkok, Thailand",
+    "India Office: Telangana, Hyderabad, India"
   ],
 
   social: {

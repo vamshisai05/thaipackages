@@ -77,9 +77,17 @@ template_bottom = """
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               Offices & Contact
             </span>
-            <address class="footer-address-text">
-              <strong>Thailand Office:</strong> Level 18, Interchange 21 Tower, Sukhumvit Road, Bangkok 10110<br>
-              <strong>India Office:</strong> Surya Residency, Khammam, Telangana
+            <address class="footer-address-text footer-offices-grid">
+              <div class="office-item office-item-footer office-item-primary">
+                <span class="office-label">Thailand Office</span>
+                <strong class="office-primary">Sukhumvit</strong>
+                <span class="office-subtext">Bangkok, Thailand</span>
+              </div>
+              <div class="office-item office-item-footer">
+                <span class="office-label">India Office</span>
+                <strong class="office-primary">Telangana</strong>
+                <span class="office-subtext">Hyderabad, India</span>
+              </div>
             </address>
             <div class="footer-direct-contacts">
               <a href="tel:+918121214181" class="footer-direct-link">📞 +91 81212 14181</a>
@@ -195,7 +203,7 @@ pages = [
         "hero_image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80",
         "content": """
 <h2 style="margin-bottom: 24px; color: var(--teal-900);">👨‍👩‍👧‍👦 Family Packages – Thailand With The Comfort Of Home</h2>
-<p>We understand the hesitations Indian families face. We initially built this specifically for families from Khammam and surrounding regions. We guarantee safety, homely Indian food, and 100% native Telugu-speaking guides to ensure you feel at home, even in Thailand.</p>
+<p>We understand the hesitations Indian families face. We initially built this specifically for families from Hyderabad, Telangana and surrounding regions. We guarantee safety, homely Indian food, and 100% native Telugu-speaking guides to ensure you feel at home, even in Thailand.</p>
 <p>Instead of squeezing into standard hotel rooms, we provide spacious Pattaya and Bangkok luxury condos with private kitchen access. Instead of shared group shuttles, every journey is conducted in a 100% private, air-conditioned vehicle.</p>
 <p><strong>Family-friendly itineraries. Zero hidden costs. Unforgettable memories.</strong></p>
 """

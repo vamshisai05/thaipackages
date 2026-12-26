@@ -39,9 +39,17 @@ for file in html_files:
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               Offices & Contact
             </span>
-            <address class="footer-address-text">
-              <strong>Thailand Office:</strong> Level 18, Interchange 21 Tower, Sukhumvit Road, Bangkok 10110<br>
-              <strong>India Office:</strong> Surya Residency, Khammam, Telangana
+            <address class="footer-address-text footer-offices-grid">
+              <div class="office-item office-item-footer office-item-primary">
+                <span class="office-label">Thailand Office</span>
+                <strong class="office-primary">Sukhumvit</strong>
+                <span class="office-subtext">Bangkok, Thailand</span>
+              </div>
+              <div class="office-item office-item-footer">
+                <span class="office-label">India Office</span>
+                <strong class="office-primary">Telangana</strong>
+                <span class="office-subtext">Hyderabad, India</span>
+              </div>
             </address>
             <div class="footer-direct-contacts">
               <a href="tel:+918121214181" class="footer-direct-link">📞 +91 81212 14181</a>

@@ -383,6 +383,116 @@ body.drawer-open .ig-float {
   border-color: #dc2743;
 }
 
+/* Office location hierarchy — area-only, symmetric desktop & mobile layout */
+.footer-offices-grid,
+.contact-offices-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.footer-offices-grid {
+  margin-top: 8px;
+  max-width: 340px;
+}
+
+.contact-offices-grid {
+  gap: 12px;
+  max-width: 460px;
+}
+
+.office-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.office-item-footer {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.office-item-footer.office-item-primary {
+  border-color: rgba(242, 170, 39, 0.45);
+  background: rgba(242, 170, 39, 0.09);
+}
+
+.office-item-footer .office-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.3;
+}
+
+.office-item-footer .office-primary {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--gold);
+}
+
+.office-item-footer .office-subtext {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.58);
+  margin-top: 1px;
+}
+
+.office-item-light {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.office-item-light.office-item-primary {
+  border-color: rgba(242, 170, 39, 0.55);
+  background: var(--gold-light);
+}
+
+.office-item-light .office-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.office-item-light .office-primary {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--teal-950);
+}
+
+.office-item-light .office-subtext {
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--text-muted);
+  opacity: 0.78;
+  margin-top: 2px;
+}
+
+@media (max-width: 380px) {
+  .footer-offices-grid,
+  .contact-offices-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Telugu helper labels: a touch smaller and never all-caps */
 [lang="te"] {
   text-transform: none !important;
