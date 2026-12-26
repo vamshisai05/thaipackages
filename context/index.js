@@ -6,7 +6,7 @@
 import { BRAND } from './brand.js';
 import { BUSINESS } from './business.js';
 // Bump ?v= whenever these files change: /context/* is served as immutable for 1 year (see _headers)
-import { CONTACT, isContactConfigured, getWhatsAppUrl } from './contact.js?v=4';
+import { CONTACT, isContactConfigured, getWhatsAppUrl } from './contact.js?v=5';
 import { DESTINATIONS } from './destinations.js?v=6';
 import { PACKAGES } from './packages.js?v=6';
 import { NAVIGATION, PRIMARY_CTA, SECONDARY_CTA } from './navigation.js';

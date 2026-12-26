@@ -24,15 +24,15 @@ export const CONTACT = {
   offices: [
     {
       label: "Thailand Office",
-      primary: "Sukhumvit",
-      subtext: "Bangkok, Thailand",
+      primary: "Bangkok",
+      subtext: "Sukhumvit, Thailand",
       addressLocality: "Sukhumvit, Bangkok",
       addressCountry: "TH"
     },
     {
       label: "India Office",
-      primary: "Telangana",
-      subtext: "Hyderabad, India",
+      primary: "Hyderabad",
+      subtext: "Telangana, India",
       addressLocality: "Hyderabad",
       addressRegion: "Telangana",
       addressCountry: "IN"
@@ -40,8 +40,8 @@ export const CONTACT = {
   ],
 
   officeLocations: [
-    "Thailand Office: Sukhumvit, Bangkok, Thailand",
-    "India Office: Telangana, Hyderabad, India"
+    "Thailand Office: Bangkok, Sukhumvit, Thailand",
+    "India Office: Hyderabad, Telangana, India"
   ],
 
   social: {

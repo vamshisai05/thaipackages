@@ -23,13 +23,13 @@ $footer = @'
             <address class="footer-address-text footer-offices-grid">
               <div class="office-item office-item-footer office-item-primary">
                 <span class="office-label">Thailand Office</span>
-                <strong class="office-primary">Sukhumvit</strong>
-                <span class="office-subtext">Bangkok, Thailand</span>
+                <strong class="office-primary">Bangkok</strong>
+                <span class="office-subtext">Sukhumvit, Thailand</span>
               </div>
               <div class="office-item office-item-footer">
                 <span class="office-label">India Office</span>
-                <strong class="office-primary">Telangana</strong>
-                <span class="office-subtext">Hyderabad, India</span>
+                <strong class="office-primary">Hyderabad</strong>
+                <span class="office-subtext">Telangana, India</span>
               </div>
             </address>
             <div class="footer-direct-contacts">
