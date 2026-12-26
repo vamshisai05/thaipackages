@@ -31,8 +31,8 @@ export const CONTACT = {
     },
     {
       label: "India Office",
-      primary: "Hyderabad",
-      subtext: "Telangana, India",
+      primary: "Telangana",
+      subtext: "Hyderabad, India",
       addressLocality: "Hyderabad",
       addressRegion: "Telangana",
       addressCountry: "IN"
@@ -41,7 +41,7 @@ export const CONTACT = {
 
   officeLocations: [
     "Thailand Office: Bangkok, Sukhumvit, Thailand",
-    "India Office: Hyderabad, Telangana, India"
+    "India Office: Telangana, Hyderabad, India"
   ],
 
   social: {

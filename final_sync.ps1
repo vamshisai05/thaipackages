@@ -27,8 +27,8 @@ $footer = @"
               </div>
               <div class="office-item office-item-footer">
                 <span class="office-label">India Office</span>
-                <strong class="office-primary">Hyderabad</strong>
-                <span class="office-subtext">Telangana, India</span>
+                <strong class="office-primary">Telangana</strong>
+                <span class="office-subtext">Hyderabad, India</span>
               </div>
             </address>
             <div class="footer-direct-contacts">
